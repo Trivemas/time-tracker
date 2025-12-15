@@ -1,0 +1,4 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { border: 2px solid rgb(245, 132, 255); }
